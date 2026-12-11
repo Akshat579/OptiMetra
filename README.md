@@ -3,184 +3,137 @@
 
 # OptiMetra
 
-### Laser-Assisted Digital Distance Measurement Device
+### A Laser-Assisted Digital Distance Measurement Device
 
-Designed & Developed by Akshat Srivastava
+Designed & Developed by **Akshat Srivastava**
 
-An ESP32-powered, custom 3D-printed distance measurement device integrating ultrasonic sensing, dual laser pointing, device localization, and emergency illumination.
+An innovative, compact, and custom 3D-printed distance measurement device integrating ultrasonic sensing, dual laser pointing, device localization, and emergency illumination.
 
-</div>
-
----
-
-<div align="center">
+<br>
 
 <img src="OptiMetra.jpeg" alt="OptiMetra Device" width="75%">
 
-### OptiMetra — The Device
+<br>
 
-*A custom-designed and 3D-printed multifunctional distance measurement device.*
+*Designed. Engineered. Built.*
 
 </div>
 
 ---
 
-## Overview
+## About the Project
 
-OptiMetra is a compact, multifunctional distance measurement device developed by Akshat Srivastava. The project combines ultrasonic distance sensing, an ESP32 microcontroller, dual laser-assisted visual pointing, and practical utility features within a custom-designed 3D-printed enclosure.
+OptiMetra is a multifunctional distance measurement device developed by Akshat Srivastava, combining embedded electronics, sensor integration, and custom 3D mechanical design into a compact handheld product.
 
-Designed with portability, functionality, and usability in mind, OptiMetra integrates distance measurement with additional features such as an audible Find My Device function, emergency illumination, and manual control.
+The device uses an ultrasonic sensor for distance measurement, supported by two laser diodes that provide visual pointing assistance. Beyond its primary measurement functionality, OptiMetra incorporates additional practical features, including a buzzer-based Find My Device option, emergency illumination, and manual switching.
 
-The device brings together embedded electronics, mechanical design, and practical product engineering into a single handheld system.
+The complete enclosure was custom-designed and 3D-printed, bringing the electronic components and functional modules together into a purpose-built device.
 
-## Features
+## Key Features
 
-- **Ultrasonic Distance Measurement** — Measures the distance to objects using an ultrasonic sensor.
-- **Dual Laser Pointing** — Two laser diodes provide visual pointing assistance toward the target.
-- **Find My Device** — Integrated buzzer functionality helps locate the device when misplaced.
-- **Emergency Illumination** — An onboard light provides additional utility in low-light conditions.
-- **Manual Control** — A physical switch enables convenient device control.
-- **ESP32-Based Control** — Microcontroller-based integration of the device's electronic functionalities.
-- **Custom 3D-Printed Enclosure** — Purpose-designed housing for compact and organized component integration.
-- **Rechargeable Power System** — Lithium-ion battery with TP4056-based charging arrangement.
+| Feature | Description |
+|---|---|
+| Ultrasonic Measurement | Measures distance to target objects using ultrasonic sensing. |
+| Dual Laser Pointing | Two laser diodes provide visual pointing assistance. |
+| Find My Device | Integrated buzzer helps locate the device when misplaced. |
+| Emergency Light | Additional illumination for low-light situations. |
+| Manual Switch | Physical switch for manual device control. |
+| Rechargeable Power | Lithium-ion battery-powered design with TP4056 charging module. |
+| Custom 3D Design | Purpose-built enclosure designed and fabricated through 3D printing. |
 
----
-
-## Hardware Architecture
+## Hardware Components
 
 | Component | Function |
 |---|---|
 | ESP32 | Main microcontroller |
 | Ultrasonic Sensor | Distance measurement |
-| 2 × Laser Diodes | Visual pointing assistance |
-| Buzzer | Find My Device functionality |
+| 2 Laser Diodes | Visual pointing assistance |
+| Buzzer | Audible device-location functionality |
 | Physical Switch | Manual control |
 | Emergency Light | Auxiliary illumination |
-| Lithium-Ion Battery | Portable power source |
+| Lithium-Ion Battery | Portable power supply |
 | TP4056 Module | Battery charging |
-| 3D-Printed Enclosure | Mechanical housing |
+| 3D-Printed Enclosure | Custom mechanical structure |
 
----
+## Engineering & Design
 
-## Functional Modules
+OptiMetra integrates electronic functionality with custom mechanical fabrication.
 
-### 1. Ultrasonic Distance Measurement
+The enclosure was designed specifically for the device rather than relying on a standard electronics casing. Its 3D-printed construction provides a dedicated housing for the sensing, pointing, control, illumination, and power components.
 
-OptiMetra utilizes an ultrasonic sensor to measure the distance between the device and a target object.
+The project brings together:
 
-The ESP32 processes the sensor readings and manages the measurement functionality.
+- Embedded systems integration
+- Ultrasonic sensing
+- Laser-assisted visual pointing
+- Portable power design
+- Functional product engineering
+- 3D modelling and fabrication
 
-### 2. Dual Laser-Assisted Pointing
+## 3D Design File
 
-Two laser diodes are integrated into the device to provide a visible reference for pointing toward the intended measurement target.
+<div align="center">
 
-The laser diodes assist with visual alignment, while the ultrasonic sensor performs the actual distance measurement.
+### Custom Mechanical Design
 
-### 3. Find My Device
+<a href="OptiMetra%20Design%20File.stl">
 
-An onboard buzzer provides an audible device-location feature, helping the user identify the device when it is misplaced.
+<img src="https://img.shields.io/badge/3D%20Design-Download%20STL-8A5CF6?style=for-the-badge&logo=github" alt="Download 3D Design">
 
-### 4. Emergency Illumination
+</a>
 
-An integrated emergency light adds a practical illumination feature, extending the functionality of the device beyond distance measurement.
+<br>
 
-### 5. Rechargeable Power System
+[View OptiMetra Design File (.STL)](OptiMetra%20Design%20File.stl)
 
-The device incorporates a lithium-ion battery and TP4056 charging module to support rechargeable portable operation.
+</div>
 
-### 6. Custom Mechanical Design
+The STL file contains the 3D model associated with the custom-designed OptiMetra enclosure.
 
-The entire device enclosure was designed specifically for OptiMetra and fabricated using 3D printing.
+The model can be downloaded for inspection and opened using compatible 3D modelling or slicing software.
 
-The custom housing integrates the electronics, sensor, laser diodes, controls, buzzer, illumination, and power system into a unified physical design.
-
----
-
-## 3D Design & Fabrication
-
-OptiMetra features a custom-designed 3D-printed enclosure developed around its electronic components and functional requirements.
-
-The mechanical design was created to accommodate the hardware while maintaining a compact and integrated device form.
-
-The design files and fabrication assets will be available in the repository.
-
-Explore the [`3d-design`](3d-design/) directory for the enclosure and related design files.
-
----
-
-## Firmware
-
-The firmware is developed for the ESP32 platform and integrates the device's measurement and auxiliary functionalities.
-
-The source code and implementation details will be available in the [`firmware`](firmware/) directory.
-
----
-
-## Media & Recognition
+## Media Coverage
 
 <div align="center">
 
 ### Featured in Amar Ujala
 
-<img src="News.jpeg" alt="OptiMetra Newspaper Article in Amar Ujala" width="80%">
+<img src="News.jpeg" alt="OptiMetra featured in Amar Ujala Newspaper" width="80%">
 
-*OptiMetra featured in Amar Ujala on 6 March 2026.*
+*Newspaper coverage of OptiMetra published on 6 March 2026.*
 
 </div>
 
-OptiMetra received newspaper coverage in Amar Ujala on 6 March 2026, highlighting the project and its development.
-
----
+OptiMetra was featured in Amar Ujala on 6 March 2026, providing newspaper recognition for the project.
 
 ## Project Specifications
 
-| Attribute | Details |
+| Parameter | Details |
 |---|---|
-| Project Name | OptiMetra |
+| Project | OptiMetra |
 | Creator | Akshat Srivastava |
 | Domain | Embedded Systems & Product Design |
-| Microcontroller | ESP32 |
-| Measurement Technology | Ultrasonic Sensing |
+| Controller | ESP32 |
+| Measurement | Ultrasonic Sensor |
 | Visual Pointing | Dual Laser Diodes |
-| Device Localization | Buzzer |
-| Additional Functionality | Emergency Illumination |
-| Mechanical Fabrication | 3D Printing |
-| Power Source | Lithium-Ion Battery |
-| Charging Module | TP4056 |
+| Additional Features | Buzzer, Emergency Light, Manual Switch |
+| Power | Lithium-Ion Battery |
+| Charging | TP4056 |
+| Fabrication | Custom 3D-Printed Enclosure |
+| Design Asset | STL File |
 | Media Recognition | Amar Ujala |
 | Publication Date | 6 March 2026 |
 
 ---
 
-## Future Scope
-
-Potential directions for further development include:
-
-- Enhanced measurement accuracy and calibration.
-- Improved measurement display and user interface.
-- Battery-level monitoring.
-- Improved enclosure ergonomics.
-- Additional accessibility and measurement functionalities.
-- Further optimization of power consumption.
-
----
-
-## About the Creator
-
 <div align="center">
 
-### Akshat Srivastava
+### OptiMetra
 
-Embedded Systems | Robotics | Product Innovation
+*An exploration of practical engineering, embedded electronics, and product innovation.*
 
-</div>
+Designed & Developed by
 
-OptiMetra represents an exploration of practical engineering through embedded electronics, sensor integration, custom mechanical design, and product development.
-
----
-
-<div align="center">
-
-Designed and developed by Akshat Srivastava.
+## Akshat Srivastava
 
 </div>
