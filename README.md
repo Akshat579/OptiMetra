@@ -15,7 +15,7 @@ An ESP32-powered, custom 3D-printed distance measurement device integrating ultr
 
 <div align="center">
 
-<img src="images/OptiMetra.jpeg" alt="OptiMetra Device" width="75%">
+<img src="OptiMetra.jpeg" alt="OptiMetra Device" width="75%">
 
 ### OptiMetra — The Device
 
