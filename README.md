@@ -122,7 +122,7 @@ The source code and implementation details will be available in the [`firmware`]
 
 ### Featured in Amar Ujala
 
-<img src="images/News.jpg" alt="OptiMetra Newspaper Article in Amar Ujala" width="80%">
+<img src="News.jpeg" alt="OptiMetra Newspaper Article in Amar Ujala" width="80%">
 
 *OptiMetra featured in Amar Ujala on 6 March 2026.*
 
